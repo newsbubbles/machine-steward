@@ -1,0 +1,14 @@
+{
+  "name": "machine-steward",
+  "description": "machine-steward, one agent that keeps a shared computer healthy for all the others",
+  "owner": { "name": "Nate Codes", "url": "https://github.com/newsbubbles" },
+  "plugins": [
+    {
+      "name": "machine-steward",
+      "source": "./",
+      "description": "Watch CPU, heat, memory and disk on a machine many agents share; trace trouble to its owner and tell them once, with numbers.",
+      "category": "productivity",
+      "tags": ["monitoring", "multi-agent", "shared-machine", "ops"]
+    }
+  ]
+}

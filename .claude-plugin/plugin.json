@@ -1,0 +1,11 @@
+{
+  "name": "machine-steward",
+  "displayName": "machine-steward",
+  "version": "0.1.0",
+  "description": "Keep one shared computer healthy while many AI agents run work on it: watch CPU, heat, memory and disk, trace each problem to the agent that owns it, tell that owner with the numbers, and bring the human in only for what is theirs. Comes with a sampler, wake watchers, ownership tracing, a disk sizer and a safe folder mover.",
+  "author": { "name": "Nate Codes", "url": "https://github.com/newsbubbles" },
+  "homepage": "https://github.com/newsbubbles/machine-steward",
+  "repository": "https://github.com/newsbubbles/machine-steward",
+  "license": "MIT",
+  "keywords": ["monitoring", "multi-agent", "shared-machine", "memory", "disk", "ops", "skill"]
+}

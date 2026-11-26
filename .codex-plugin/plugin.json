@@ -1,0 +1,25 @@
+{
+  "name": "machine-steward",
+  "version": "0.1.0",
+  "description": "Keep one shared computer healthy while many AI agents run work on it: watch CPU, heat, memory and disk, trace each problem to the agent that owns it, tell that owner with the numbers, and bring the human in only for what is theirs. Comes with a sampler, wake watchers, ownership tracing, a disk sizer and a safe folder mover.",
+  "author": { "name": "Nate Codes", "url": "https://github.com/newsbubbles" },
+  "homepage": "https://github.com/newsbubbles/machine-steward",
+  "repository": "https://github.com/newsbubbles/machine-steward",
+  "license": "MIT",
+  "keywords": ["monitoring", "multi-agent", "shared-machine", "memory", "disk", "ops"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "machine-steward",
+    "shortDescription": "Keep a shared machine healthy for many agents",
+    "longDescription": "Keep one shared computer healthy while many AI agents run work on it: watch CPU, heat, memory and disk, trace each problem to the agent that owns it, tell that owner with the numbers, and bring the human in only for what is theirs. Comes with a sampler, wake watchers, ownership tracing, a disk sizer and a safe folder mover.",
+    "developerName": "Measured Instruments LLC",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://github.com/newsbubbles/machine-steward",
+    "defaultPrompt": [
+      "Be the machine steward for this computer. Start the sampler and tell me what you see.",
+      "Something is eating my memory. Use machine-steward to find who.",
+      "Where did my disk space go today?"
+    ]
+  }
+}
