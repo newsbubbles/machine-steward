@@ -190,8 +190,8 @@ rule gets forgotten.
   use durations.
 
 **29. Cut your own load first, at once.**
-- *Case:* During a live set at 93% CPU, the steward's own server restart stayed an "open item". The human's
-  answer was clear: the show must go on, so take it off now.
+- *Case:* During a live set at 93% CPU, the steward's own server restart stayed an "open item". The human
+  wanted it handled at once, because the set came first.
 - *Lesson:* Your own jobs, servers, and restarts are reversible, so cut them immediately and report it in one
   line. Another agent's job: message its owner.
 
