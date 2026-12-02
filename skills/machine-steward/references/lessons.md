@@ -87,6 +87,12 @@ rule gets forgotten.
   held 4. The other 18 to 20 GB were shared sections and drivers, owned by no process.
 - *Lesson:* Split the commit charge before you assign blame. Do not ask the biggest process to give back memory
   that it does not hold.
+- *Later case:* For two days about 31 GB of commit stayed "unowned". Then, in one sample, it fell to 3 GB, the
+  process count fell from about 1600 to 900, and Windows shrank the pagefile by 20 GB. The virtual machine
+  process (`vmmem`, used by WSL and Docker) had been in the CPU top list that morning and was gone after. A VM's
+  memory does not show in any process's private bytes, so it lands in "unowned".
+- *Lesson, added:* When the unowned part is large, check for `vmmem` or `vmmemWSL` first and ask who runs the
+  VM. That is a holder you can name.
 
 **12. Stopping a shell does not stop its children (Windows).**
 - *Case:* An agent stopped its background retry loop. The loop's job-board waiter kept waiting. The next run
